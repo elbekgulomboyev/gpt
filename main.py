@@ -56,7 +56,7 @@ def get_subjects_keyboard():
     return builder.as_markup()
 
 @dp.message(Command("start"))
-async def start_handler(message: types.Message, state: FSMContext):
+async def start_handler(message:types.Message, state: FSMContext):
     await state.clear()
     await message.answer(
         "👋 Xush kelibsiz! Slayd yaratish uchun avval **fanni tanlang**:",
